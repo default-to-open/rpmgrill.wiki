@@ -11,3 +11,17 @@ Reasons:
 * Taskotron can provide an additional tool to check Fedora builds (https://phab.qadevel.cloud.fedoraproject.org/T281)
 
 https://bugzilla.redhat.com/buglist.cgi?quicksearch=product%3Arpmgrill%20target_release%3A0.28&list_id=3389211[Bugs for 0.28]
+
+
+RPMGrill 0.29 business objective: Allow to specify which tests to run
+---------------------------------------------------------------------
+
+Target for release: September 2015
+
+This change allows to specify which rpmgrill tests should be run against a build.
+
+Reasons:
+
+* Some tests are not applicable for certain builds
+
+https://bugzilla.redhat.com/buglist.cgi?quicksearch=product%3Arpmgrill%20target_release%3A0.29&list_id=3389214[Bugs for 0.29]
