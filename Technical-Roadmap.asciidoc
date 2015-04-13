@@ -1,0 +1,13 @@
+RPMGrill 0.28 business objective: Make rpmgrill compatible to run in a CI
+-------------------------------------------------------------------------
+
+Target for release: April 2015
+
+This change would make rpmgrill compatible to run in a CI environment like Jenkins to perform tests on builds.
+
+Reasons:
+
+* Developers can analyse their RPMs on the spot without waiting or integrating into a provided service
+* Taskotron can provide an additional tool to check Fedora builds (https://phab.qadevel.cloud.fedoraproject.org/T281)
+
+https://bugzilla.redhat.com/buglist.cgi?quicksearch=product%3Arpmgrill%20target_release%3A0.28&list_id=3389211[Bugs for 0.28]
