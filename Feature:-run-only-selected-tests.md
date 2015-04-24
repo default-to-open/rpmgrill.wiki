@@ -115,7 +115,7 @@ Grill::invoke_plugin($plugin, @disabled_tests) {
 ```
 
 
-## Questions/Doubts ##
+## Questions/Doubts/Conclusion ##
 ### Does this all make sense? ###
 Isn't all this equal to separating out each test in a plugin into another plugin? 
 
